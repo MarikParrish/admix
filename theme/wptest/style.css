@@ -1,0 +1,22 @@
+/*
+Theme Name: wptest
+Author: Test
+Version: 1.0
+ */
+
+.header__navigation-menu{
+    display:flex;
+    justify-content: center;
+    gap:45px;
+    list-style-type: none;
+}
+
+.header__navigation-menu a{
+    text-decoration: none;
+    color:#000;
+    transition: .3s all;
+}
+
+.header__navigation-menu a:hover{
+    color: #817070;
+}
